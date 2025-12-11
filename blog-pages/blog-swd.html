@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexpro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+
+<body>
+    <header class="tophead d-flex justify-content-between p-3 px-4 w-100 align-items-center d-none d-lg-flex"
+        data-aos="fade-down" data-aos-delay="200">
+        <div class="continfo">
+            <h6 class="text-white fs-6 d-flex flex-wrap gap-1 fw-300">
+                <img src="/img/phone.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">+91-7789041588 |
+                <img src="/img/mail.svg" alt="" class="img-fluid me-2 ms-2"
+                    style="height: 20px;">nexprosolutionofficial@gmail.com |
+                <img src="/img/location.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">Plot No 414, Near
+                Palamandap, Rashulgrah, 751010
+            </h6>
+        </div>
+        <div class="socialicon d-flex flex-wrap gap-1">
+            <a href="https://www.facebook.com" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/fb.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+            <a href="https://www.instagram.com" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/insta.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/in.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+            <a href="https://www.whatsapp.com" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/wp.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+            <a href="https://web.telegram.org" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/telegram.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+            <a href="https://www.google.com" target="_blank"
+                class="text-white d-flex flex-direction-row align-items-center">
+                <img src="/img/google.svg" alt="" class="img-fluid" style="height: 20px;">
+            </a>
+        </div>
+    </header>
+    <main class="bg">
+        <!-- navbar -->
+        <nav class="navbar" data-aos="fade-down" data-aos-delay="400">
+            <a href="/index.html"><img src="/img/Nexpro-Solution-Logo.png" alt=""></a>
+
+            <!-- Hamburger Icon (only visible on mobile and tablet) -->
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="ntag">
+                <a href="/index.html">Home</a>
+                <div class="dropdown">
+                    <a href="/our-company.html">About Us <i class="fa fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <h5 class="px-3 d-flex gap-2"><i class="fa-solid fa-user-group"></i><span
+                                style="color: #42CFFB; font-weight: 700;">About Us</span></h5>
+                        <a href="/About us/our-company.html">Our Company</a>
+                        <a href="/About us/whyus.html">Why Us</a>
+                        <a href="/About us/ourteam.html">Our Team</a>
+                        <a href="/About us/faq.html">FAQ</a>
+                        <a href="/About us/casestudies-page.html">Case Studies</a>
+                    </div>
+                </div>
+                <div class="dropdown2">
+                    <a href="">IT-Services <i class="fa fa-caret-down"></i></a>
+                    <div class="mega-menu">
+                        <div class="dropdown-columns">
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/customweb.svg" alt="">
+                                    <h3>Website <br> development</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/It-services/website-dev/custom-web-design.html">Custom Website Design
+                                            &
+                                            Development <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/website-dev/e-com-web.html">E-Commerce
+                                            Website Development <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/website-dev/wordpress.html">Wordpress Website Development
+                                            <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/website-dev/landing-page.html">Landing Page Development
+                                            <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/website-dev/web-maintenance.html">Website Maintenance
+                                            & Support<i class="fa-solid fa-caret-right"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/mobile.svg" alt="">
+                                    <h3>Mobile & Desktop<br>App Development</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/It-services/mobile-app/android-app.html">Android App Development <i
+                                                class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/mobile-app/ios-app.html">IOS App Development
+                                            <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/mobile-app/desktop-app.html">Desktop App
+                                            Development <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/mobile-app/ecom-app.html">E-commerce App
+                                            Development <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/mobile-app/app-maintenance.html">App Maintenance &
+                                            Support <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/e-com.svg" alt="">
+                                    <h3>Custom <br> Development</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/It-services/custom-dev/custom-software.html">Custom Software <i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/custom-dev/ar-vr-dev.html">AR VR
+                                            Development <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/custom-dev/ai.html">Artificial
+                                            Intelligence <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/custom-dev/web-scrapper.html">Web Scrapper
+                                            Development <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/custom-dev/chrome-ext.html">Chrome Extension <i
+                                                class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/cloudhost.svg" alt="">
+                                    <h3> Other <br> Services</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/It-services/other-service/ui-ux.html">UI/UX Design <i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/other-service/shopify-app.html">Shopify App
+                                            Development <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/It-services/other-service/maintenance-support.html">Maintenance
+                                            Support <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/other-service/embedded-system.html">Embedded Systems
+                                            <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/It-services/other-service/remote-team.html">Remote Team Extension
+                                            <i class="fa-solid fa-caret-right"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown2">
+                    <a href="">Marketing-Services <i class="fa fa-caret-down"></i></a>
+                    <div class="mega-menu2">
+                        <div class="dropdown-columns2">
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/digimar.svg" alt="">
+                                    <h3>Search Marketing <br> <span style="opacity: 0;">Yo</span></h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/marketing-service/search-marketing/seo.html">Search Engine
+                                            Optimization (SEO)<i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/search-marketing/sem.html">Search Engine Marketing
+                                            (SEM)<i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/search-marketing/local-seo.html">Local SEO<i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/seoi.svg" alt="">
+                                    <h3>Content Marketing <br> <span style="opacity: 0.0;">Design</span></h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/marketing-service/content-marketing/blog-writing.html">Blog Writing <i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/content-marketing/video-creation.html">Video Content
+                                            Creation<i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                    <li><a href="/marketing-service/content-marketing/infographics.html">Infographics
+                                            Creation <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/socialmm.svg" alt="">
+                                    <h3>Social Media <br> Marketing</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/marketing-service/social-media-marketing/smo.html">Social Media
+                                            Optimization (SMO) <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/social-media-marketing/paid-social.html">Paid Social
+                                            Ads <i class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/social-media-marketing/Influencer-collab.html">Influencer
+                                            Collaboration <i class="fa-solid fa-caret-right"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <div class="megicon">
+                                    <img src="/img/uiux.svg" alt="">
+                                    <h3>Direct Marketing <br> <span style="opacity: 0.0;">Design</span></h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/marketing-service/direct-marketing/email.html">Email Marketing <i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/direct-marketing/sms.html">SMS Marketing <i
+                                                class="fa-solid fa-caret-right"></i></a></li>
+                                    <li><a href="/marketing-service/direct-marketing/whatsapp.html">WhatsApp Marketing
+                                            <i class="fa-solid fa-caret-right"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown2">
+                    <a href="">Sectors <i class="fa fa-caret-down"></i></a>
+                    <div class="mega-menu3">
+                        <div class="dropdown-columns2">
+                            <div class="column">
+                                <!-- <div class="megicon">
+                                    <img src="/img/digimar.svg" alt="">
+                                    <h3>Search Marketing <br> <span style="opacity: 0;">Yo</span></h3>
+                                </div> -->
+                                <ul id="sector">
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-regular fa-hospital"></i>Hospital
+                                        </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-solid fa-clipboard-list"></i>Insurance</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-landmark"></i>Loan</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-regular fa-building"></i>RealiState</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-solid fa-school"></i>Education</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <!-- <div class="megicon">
+                                    <img src="/img/seoi.svg" alt="">
+                                    <h3>Content Marketing <br> <span style="opacity: 0.0;">Design</span></h3>
+                                </div> -->
+                                <ul id="sector">
+                                    <li id="sectors">
+                                        <a href="/temp.html"><i class="fa-solid fa-people-arrows"></i>ManPower</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors">
+                                        <a href="/temp.html"><i class="fa-solid fa-store"></i>FMCG</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors">
+                                        <a href="/temp.html"><i class="fa-solid fa-car-side"></i>Automobile</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors">
+                                        <a href="/temp.html"><i class="fa-solid fa-camera"></i>PhotoGraphy</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors">
+                                        <a href="/temp.html"><i class="fa-solid fa-screwdriver-wrench"></i>Machinary</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <!-- <div class="megicon">
+                                    <img src="/img/socialmm.svg" alt="">
+                                    <h3>Social Media <br> Marketing</h3>
+                                </div> -->
+                                <ul id="sector">
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-handshake"></i>Political
+                                        </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-house"></i>NGO</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-regular fa-newspaper"></i>News
+                                        </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-broom"></i>Cleaning </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-solid fa-helmet-safety"></i>Construction </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <!-- <div class="megicon">
+                                    <img src="/img/uiux.svg" alt="">
+                                    <h3>Direct Marketing <br> <span style="opacity: 0.0;">Design</span></h3>
+                                </div> -->
+                                <ul id="sector">
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-solid fa-industry"></i>Manufacturing </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-spa"></i>Wellnes</a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-solid fa-ring"></i>Matrimony </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i class="fa-regular fa-moon"></i>Astrology
+                                        </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                    <li id="sectors"><a href="/temp.html"><i
+                                                class="fa-solid fa-clapperboard"></i>Entertainment </a>
+                                        <i class="fa-solid fa-caret-right"></i>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="/blogpage.html">Blogs</a>
+                <!-- <a href="/contactpage.html">Contact</a> -->
+                <a href="/careerpage.html">Career</a>
+            </div>
+            <div id="btn">
+                <a href="/contactpage.html">Contact Us</a>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu">
+            <a href="/index.html">Home</a>
+            <!-- Dropdown Menu Item -->
+            <div class="mobile-dropdown">
+                <a href="#" class="dropdown-toggle">About Us</a>
+                <div class="mobile-dropdown-content">
+                    <a href="/About us/our-company.html">Our Company</a>
+                    <a href="/About us/whyus.html">Why Us</a>
+                    <a href="/About us/ourteam.html">Our Team</a>
+                    <a href="/About us/faq.html">FAQ</a>
+                    <a href="/temp.html">Case Studies</a>
+                </div>
+            </div>
+            <div class="mobile-dropdown">
+                <a href="#" class="dropdown-toggle">It-Services</a>
+                <div class="mobile-dropdown-content">
+                    <a href="/mobile-menu/it-services/website-dev.html">Website Development</a>
+                    <a href="/mobile-menu/it-services/mobile&desktop-dev.html">Mobile & Desktop App Development</a>
+                    <a href="/mobile-menu/it-services/custom-dev.html">Custom Development</a>
+                    <a href="/mobile-menu/it-services/other-service.html">Other Services</a>
+                </div>
+            </div>
+            <div class="mobile-dropdown">
+                <a href="#" class="dropdown-toggle">Marketing-Services</a>
+                <div class="mobile-dropdown-content">
+                    <a href="/mobile-menu/marketing-services/search-marketing.html">Search Marketing</a>
+                    <a href="/mobile-menu/marketing-services/content-marketing.html">Content Marketing</a>
+                    <a href="/mobile-menu/marketing-services/social-media.html">Social Media Marketing</a>
+                    <a href="/mobile-menu/marketing-services/direct-marketing.html">Direct Marketing</a>
+                </div>
+            </div>
+            <a href="/temp.html">Sectors</a>
+            <a href="/blogpage.html">Blogs</a>
+            <a href="/careerpage.html">Career</a>
+            <a href="/contactpage.html">Contact Us</a> <!-- Contact Us inside the hamburger for mobile -->
+        </div>
+        <!-- end of navbar -->
+        <section class="home d-flex justify-content-center">
+            <a><img src="/img/software development.png" alt="" class="img-fluid" style="width: 1550px;"> </a>
+        </section>
+    </main>
+    <section class="bg">
+        <div class="container my-5">
+            <div class="row">
+                <!-- Main Content Section -->
+                <div class="col-lg-8">
+                    <h2 class="main-title">The Future of Software Development: Embracing Innovation and Efficiency
+                    </h2>
+                    <p class="main-text">
+                        Software development has evolved dramatically over the years, transforming the way we live,
+                        work, and interact with technology. As we look to the future, several trends and innovations
+                        promise to further revolutionize the field. In this blog post, we’ll explore the latest
+                        advancements in software development and how they’re shaping the future of the industry.
+                    </p>
+                    <h3 class="section-subtitle">Understanding Software Development</h3>
+                    <p class="main-text">
+                        Software development is the process of designing, creating, testing, and maintaining software
+                        applications. It involves a range of tasks, from coding and debugging to deploying and updating
+                        software. The goal is to create functional, efficient, and user-friendly applications that solve
+                        specific problems or meet certain needs.
+                    </p>
+                    <h3 class="section-subtitle">Key Trends Shaping the Future of Software Development </h3>
+                    <p class="main-text">
+                    <ul>
+                        <li>Artificial Intelligence and Machine Learning Artificial Intelligence (AI) and
+                            Machine Learning (ML) are becoming integral to software development. AI-powered
+                            tools can automate repetitive tasks, improve code quality, and even predict potential
+                            issues before they arise. ML algorithms can analyze vast amounts of data to provide
+                            insights that enhance decision-making and drive innovation.
+                        </li>
+                        <li>DevOps and Continuous Integration/Continuous Deployment (CI/CD) DevOps
+                            practices and CI/CD pipelines are transforming the way software is developed and
+                            delivered. By integrating development and operations, DevOps ensures faster, more
+                            reliable software releases. CI/CD automates the testing and deployment process,
+                            allowing for continuous updates and improvements. This results in quicker time-to-
+                            market and higher-quality software.</li>
+                        <li>Optimize for Local SEO
+                        </li>
+                        <li>Cloud Computing Cloud computing has revolutionized software development by
+                            providing scalable, on-demand resources. Developers can leverage cloud services to
+                            build, test, and deploy applications without the need for physical infrastructure. This
+                            flexibility allows for rapid development and deployment, reducing costs and
+                            improving efficiency.</li>
+                    </ul>
+                    </p>
+                    <h3 class="section-subtitle">Benefits of Modern Software Development Practices</h3>
+                    <p class="main-text">
+                        <li>Enhanced Efficiency: Modern tools and practices streamline the development
+                            process, reducing time and effort required to create and deploy applications.</li>
+                        <li>Improved Quality: Automated testing and continuous integration ensure that
+                            software is thoroughly tested and high-quality before release. </li>
+                        <li>Greater Flexibility: Cloud computing and microservices architecture provide the
+                            flexibility to scale applications and adapt to changing requirements.</li>
+                    </p>
+                    <h3 class="section-subtitle">Strategies for Successful Software Development</h3>
+                    <p class="main-text">
+                        <li>Adopt Agile Methodologies Agile methodologies focus on iterative development,
+                            where projects are divided into small, manageable chunks. This approach allows for
+                            continuous feedback, collaboration, and improvement, resulting in faster and more
+                            responsive development cycles.</li>
+                        <li>Invest in Training and Development As technology evolves, so must the skills of
+                            your development team. Investing in continuous training and development ensures
+                            that your team stays up-to-date with the latest tools, technologies, and best practices.
+                        </li>
+                        <li>Foster Collaboration Effective software development requires collaboration between
+                            developers, designers, testers, and stakeholders. Foster a culture of open
+                            communication and teamwork to ensure that all aspects of the project are aligned and
+                            working towards a common goal.</li>
+                    </p>
+                    <h3 class="section-subtitle">Final Thoughts</h3>
+                    <p class="main-text">
+                        The future of software development is bright, with numerous innovations and trends driving
+                        the industry forward. By embracing these advancements, businesses can enhance their
+                        development processes, create high-quality applications, and stay competitive in the digital
+                        age. At NexPro Solution, we are committed to leveraging the latest technologies and best
+                        practices to deliver exceptional software solutions. If you’re looking to transform your
+                        software development approach, contact us today and let’s embark on this journey together.
+                    </p>
+                </div>
+
+                <!-- Sidebar Services Section -->
+                <div class="col-lg-4">
+                    <h3 class="s-title">Our Services</h3>
+                    <div class="s-card">
+                        <img src="/img/show1.png" alt="Android" class="service-icon">
+                        <div>
+                            <h4 class="s-name">ANDROID</h4>
+                            <p class="s-type">App Development</p>
+                        </div>
+                    </div>
+                    <div class="s-card">
+                        <img src="/img/show2.png" alt="iOS" class="service-icon">
+                        <div>
+                            <h4 class="s-name">IOS</h4>
+                            <p class="s-type">App Development</p>
+                        </div>
+                    </div>
+                    <div class="s-card">
+                        <img src="/img/show3.png" alt="Website" class="s-icon">
+                        <div>
+                            <h4 class="s-name">WEBSITE</h4>
+                            <p class="s-type">Development</p>
+                        </div>
+                    </div>
+                    <div class="s-card">
+                        <img src="/img/show4.png" alt="Android" class="s-icon">
+                        <div>
+                            <h4 class="s-name">UI/UX</h4>
+                            <p class="s-type">Design</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <section class="container p-5">
+            <div class="row justify-content-center">
+                <!-- Service Card 1 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <h4 style="text-shadow: 1px 1px 2px black;">SEO Friendly Website</h5>
+                            <p>SEO, or Search Engine Optimization, is the process of enhancing a website or online
+                                content
+                                to increase its visibility in search engine results.</p>
+                            <img src="/img/blog1.svg" alt="SEO Icon">
+                            <a href="/blog-pages/blog-seo.html" class="explore-btn">Explore <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <h4 style="text-shadow: 1px 1px 2px black;">Digital Marketing</h4>
+                        <p>Digital marketing is the use of online channels, tools, and strategies to promote products,
+                            services, or brands to connect with potential customers.</p>
+                        <img src="/img/blog2.svg" alt="Marketing Icon">
+                        <a href="/blog-pages/blog-digitalM.html" class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <h4 style="text-shadow: 1px 1px 2px black;">Software Development</h4>
+                        <p>Custom software development services tailored to your business needs, including requirements
+                            gathering, coding, testing, and deployment.</p>
+                        <img src="/img/blog3.svg" alt="Development Icon">
+                        <a href="/blog-pages/blog-swd.html" class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section py-5">
+            <div class="container">
+                <div class="row">
+                    <!-- Left Section -->
+                    <div class="col-lg-6 text-light mb-4 mb-lg-0">
+                        <h2 class="fw-bold fs-2"><span>Got a project in mind?</span></h2>
+                        <h2 class="fw-bold fs-2">Let’s bring it to life with a free consultation—connect with us today!
+                        </h2>
+                        <ul class="list-unstyled mt-4">
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/img/cf-1.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                Cost-Effective
+                                Solutions
+                            </li>
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/img/cf-2.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                Timely Delivery
+                            </li>
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/img/cf-3.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                Privacy Guarantee
+                            </li>
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/img/cf-4.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                Weekly Update
+                            </li>
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/img/cf-5.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                Strategic
+                                Partnerships
+                            </li>
+                        </ul>
+                        <!-- <hr class="my-4"> -->
+                        <!-- <h4 class="pt-4 fw-bold fs-2" style="text-shadow: 2px 3px 3px black;">Contact Information</h4>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2">
+                                <img src="/img/cf-6.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;"> +91
+                                7789041588
+                            </li>
+                            <li class="mb-2">
+                                <img src="/img/cf-7.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;">
+                                info@nexprosolution.com
+                            </li>
+                            <li>
+                                <img src="/img/cf-8.svg" alt="" class="img-fluid me-2 ms-2" style="height: 20px;"> Plot
+                                No 414, near
+                                Palamandap, Rasulgarh, Bhubaneswar, Odisha 751010
+                            </li>
+                        </ul> -->
+                    </div>
+
+                    <!-- Right Section (Form) -->
+                    <div class="col-lg-6">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your Name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="company" class="form-label">Company Name (Optional)</label>
+                                <input type="text" class="form-control" id="company" placeholder="Your company's name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email*</label>
+                                <input type="email" class="form-control" id="email" placeholder="xyz@gmail.com">
+                            </div>
+                            <div class="mb-3">
+                                <label for="service" class="form-label">Select Service (Optional)</label>
+                                <input type="text" class="form-control" id="service" placeholder="Select Services">
+                            </div>
+                            <!-- <div class="mb-3">
+                      <label for="price" class="form-label">Set price range (Optional)</label>
+                      <input type="number" class="form-control" id="price" placeholder="32000">
+                  </div> -->
+                            <div class="mb-3">
+                                <label for="details" class="form-label">Project Details*</label>
+                                <textarea class="form-control" id="details" rows="4"
+                                    placeholder="Tell us more about your project idea..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-warning w-100">Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+    <!-- Footer Section -->
+    <footer class="footer text-white">
+        <div class="footer-overlay py-5">
+            <div class="container">
+                <!-- Footer Logo -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col text-center">
+                        <img src="/img/Nexpro-Solution-Logo.png" alt="Logo" class="img-fluid" style="height: 80px;">
+                    </div>
+                </div>
+
+                <!-- Footer Columns -->
+                <div class="row">
+                    <!-- Our Services -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5>Our Services</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Mobile App Development</a></li>
+                            <li><a href="#">Custom Web Development</a></li>
+                            <li><a href="#">E-commerce Development</a></li>
+                            <li><a href="#">Cloud Hosting & Deployment</a></li>
+                            <li><a href="#">Digital Marketing</a></li>
+                            <li><a href="#">SEO Optimization</a></li>
+                            <li><a href="#">Social Media Marketing</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Company -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5>Company</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Why Us</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Portfolio</a></li>
+                            <li><a href="#">Articles & Blogs</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Industry -->
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <h5>Industry</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Education</a></li>
+                            <li><a href="#">Social Media</a></li>
+                            <li><a href="#">Healthcare</a></li>
+                            <li><a href="#">E-Commerce</a></li>
+                            <li><a href="#">Real Estate</a></li>
+                            <li><a href="#">Cost-effectiveness</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Us -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <h5>Contact Us</h5>
+                        <p><img src="/img/location-icon.svg" alt="Location Icon" class="me-2">Plot No 414, near
+                            Palamandap, Rasulgardh, Bhubaneswar, Odisha 751010</p>
+                        <p><img src="/img/mail-icon.svg" alt="Mail Icon" class="me-2">Email:
+                            nexprosolutionofficial@gmail.com</p>
+
+                        <h5>Subscribe Now</h5>
+                        <form class="subscribe-form">
+                            <input type="email" placeholder="Enter your email ID" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Social Media Section -->
+                <div class="row social-media mt-4 text-center">
+                    <div class="col">
+                        <h5 class="text-white">Follow us</h5>
+                        <ul class="list-inline">
+                            <li class="list-inline-item"><a href="#"><img src="/img/fb-facebook.svg" alt="Facebook"></a>
+                            </li>
+                            <li class="list-inline-item"><a href="#"><img src="/img/insta-instagram.svg"
+                                        alt="Instagram"></a></li>
+                            <li class="list-inline-item"><a href="#"><img src="/img/x-twitter.svg" alt="Twitter"></a>
+                            </li>
+                            <li class="list-inline-item"><a href="#"><img src="/img/yt-youtube.svg" alt="YouTube"></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="row mt-4">
+                    <div class="col text-center flex-direction-row d-flex justify-content-between">
+                        <p class="mb-1">&copy; 2024 All Rights Reserved</p>
+                        <p class="mb-0">
+                            <a href="" class="text-white text-decoration-none me-3">Privacy Policy</a>
+                            <a href="" class="text-white text-decoration-none">Terms of Use</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script>
+        AOS.init();
+        AOS.init({
+            disable: 'mobile',
+            disableMobile: '768px'
+        });
+    </script>
+    <script src="/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
